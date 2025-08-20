@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FancyButton from '../components/FancyButton.jsx';
+---
+<BaseLayout>
+  <Fragment slot="title">Domov</Fragment>
+  <section>
+    <h1>Dobrodošel v Astro demo projektu</h1>
+    <p>Čisti HTML po defaultu, JS samo tam, kjer ga rabiš. Spodaj je React gumb, ki se hidrira selektivno.</p>
+    <FancyButton client:load label="Klikni me" />
+  </section>
+
+  <section>
+    <h2>Blog</h2>
+    <div class="grid">
+      <article class="card">
+        <h3><a href="/blog/first-post">Prvi zapis (MDX)</a></h3>
+        <p class="muted">Primer MDX vsebine z layoutom.</p>
+      </article>
+    </div>
+  </section>
+</BaseLayout>
